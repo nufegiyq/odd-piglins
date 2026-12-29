@@ -1,0 +1,14 @@
+name: OddPiglins
+version: 0.1.2
+main: pigs.PigsPlugin
+api-version: '26.3'
+softdepend: [Geyser-Spigot]
+description: New piglins, brutes, hoglins and a zoglin, for Java and Bedrock players
+commands:
+  piglins:
+    description: Bring one of the new piglins or hoglins
+    usage: /piglins [come [who] | crowd 1-30 [who] | show | stay | walk | turn | mad | remove | pack]
+    permission: oddpiglins.admin
+permissions:
+  oddpiglins.admin:
+    default: op
